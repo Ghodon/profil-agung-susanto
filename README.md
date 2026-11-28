@@ -16,7 +16,7 @@ Dikembangkan dari referensi https://porto-tokoku.blogspot.com/?m=1
 
 ## Teknologi
 
-Satu file statis `index.html` (HTML + CSS + JavaScript, mode terang/gelap, responsif HP–desktop). Tidak ada backend, tidak ada build step.
+Satu file statis `index.html` (HTML + CSS + JavaScript, mode terang/gelap, responsif HP–desktop, filter portofolio, timeline pengalaman). Tidak ada backend, tidak ada build step. Foto profil dan CV tertanam di dalam `index.html`; `cv.pdf` dan `profile.jpg` juga tersedia sebagai file terpisah.
 
 ## Deploy
 
@@ -25,4 +25,4 @@ Satu file statis `index.html` (HTML + CSS + JavaScript, mode terang/gelap, respo
 
 ## Catatan
 
-Nomor WhatsApp, email, lokasi, kampus/tahun lulus, dan harga produk sengaja tidak ditampilkan karena datanya belum diberikan — akan ditambahkan setelah pemilik memberikan datanya.
+Kontak: WhatsApp 0857-0874-2522, email susantoagung266@gmail.com, Kota Bekasi, Jawa Barat. Alamat jalan lengkap dari CV sengaja tidak ditampilkan. Harga produk dan kampus/tahun lulus belum diberikan — akan ditambahkan setelah pemilik memberikan datanya.
