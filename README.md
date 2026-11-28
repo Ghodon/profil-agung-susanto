@@ -21,7 +21,7 @@ Satu file statis `index.html` (HTML + CSS + JavaScript, mode terang/gelap, respo
 ## Deploy
 
 - GitHub: https://github.com/Ghodon/profil-agung-susanto
-- Vercel: (diisi setelah deploy)
+- Vercel: https://profil-agung-susanto.vercel.app/
 
 ## Catatan
 
