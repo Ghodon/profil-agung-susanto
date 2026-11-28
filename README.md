@@ -25,4 +25,4 @@ Satu file statis `index.html` (HTML + CSS + JavaScript, mode terang/gelap, respo
 
 ## Catatan
 
-Kontak: WhatsApp 0857-0874-2522, email susantoagung266@gmail.com, Kota Bekasi, Jawa Barat. Alamat rumah lengkap TIDAK ditampilkan di mana pun (CV publik `cv.pdf` sudah disanitasi: tanpa alamat jalan/nomor rumah/RT/RW). Nama lembaga ditulis terpisah bertumpuk: MI Mahasina, MTs Mahasina, MA Mahasina, Pondok Pesantren Mahasina Darul Qur'an wal Hadits. Harga produk dan kampus/tahun lulus belum diberikan — akan ditambahkan setelah pemilik memberikan datanya.
+Kontak: WhatsApp 0877-1670-6170, email susantoagung266@gmail.com, Kota Bekasi, Jawa Barat. Alamat rumah lengkap TIDAK ditampilkan di mana pun (CV publik `cv.pdf` sudah disanitasi: tanpa alamat jalan/nomor rumah/RT/RW). Nama lembaga ditulis terpisah bertumpuk: MI Mahasina, MTs Mahasina, MA Mahasina, Pondok Pesantren Mahasina Darul Qur'an wal Hadits. Harga produk dan kampus/tahun lulus belum diberikan — akan ditambahkan setelah pemilik memberikan datanya.
