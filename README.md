@@ -16,7 +16,7 @@ Dikembangkan dari referensi https://porto-tokoku.blogspot.com/?m=1
 
 ## Teknologi
 
-Satu file statis `index.html` (HTML + CSS + JavaScript, mode terang/gelap, responsif HP–desktop, filter portofolio, timeline pengalaman). Tidak ada backend, tidak ada build step. Foto profil dan CV tertanam di dalam `index.html`; `cv.pdf` dan `profile.jpg` juga tersedia sebagai file terpisah.
+Satu file statis `index.html` (HTML + CSS + JavaScript, mode terang/gelap, responsif HP–desktop, filter portofolio, timeline pengalaman, navigasi samping scroll-spy). Gaya v3 mengikuti brittanychiang.com: satu kolom terpusat yang lapang, latar navy gelap, section bernomor. Tidak ada backend, tidak ada build step. Foto profil dan CV publik yang sudah disanitasi tertanam di dalam `index.html`; `cv.pdf` dan `profile.jpg` juga tersedia sebagai file terpisah.
 
 ## Deploy
 
@@ -25,4 +25,4 @@ Satu file statis `index.html` (HTML + CSS + JavaScript, mode terang/gelap, respo
 
 ## Catatan
 
-Kontak: WhatsApp 0857-0874-2522, email susantoagung266@gmail.com, Kota Bekasi, Jawa Barat. Alamat jalan lengkap dari CV sengaja tidak ditampilkan. Harga produk dan kampus/tahun lulus belum diberikan — akan ditambahkan setelah pemilik memberikan datanya.
+Kontak: WhatsApp 0857-0874-2522, email susantoagung266@gmail.com, Kota Bekasi, Jawa Barat. Alamat rumah lengkap TIDAK ditampilkan di mana pun (CV publik `cv.pdf` sudah disanitasi: tanpa alamat jalan/nomor rumah/RT/RW). Nama lembaga ditulis terpisah bertumpuk: MI Mahasina, MTs Mahasina, MA Mahasina, Pondok Pesantren Mahasina Darul Qur'an wal Hadits. Harga produk dan kampus/tahun lulus belum diberikan — akan ditambahkan setelah pemilik memberikan datanya.
